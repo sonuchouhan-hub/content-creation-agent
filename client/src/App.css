@@ -1,0 +1,188 @@
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: linear-gradient(135deg, #ffe6ec, #ffd6e3);
+}
+
+/* ===== PAGE WRAPPER ===== */
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* ===== MAIN CARD ===== */
+.card {
+  background: #ffffff;
+  border-radius: 18px;
+  width: 100%;
+  max-width: 900px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(255, 105, 135, 0.2);
+}
+
+/* ===== TITLE ===== */
+.title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #c2185b;
+  margin-bottom: 30px;
+}
+
+/* ===== FORM ===== */
+.form-row {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+input,
+select {
+  flex: 1;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid #f3b6c6;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #e91e63;
+}
+
+/* ===== BUTTON ===== */
+button {
+  background: linear-gradient(135deg, #e91e63, #f06292);
+  color: #fff;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===== RESULT ===== */
+.result-section {
+  margin-top: 35px;
+}
+
+.result-section h2 {
+  color: #c2185b;
+  margin-bottom: 10px;
+}
+
+/* ===== RESULT CARD ===== */
+.result-card {
+  background: #fff7f9;
+  border-left: 5px solid #e91e63;
+  border-radius: 12px;
+  padding: 20px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #333;
+}
+
+pre {
+  white-space: pre-wrap;
+  margin: 0;
+}
+
+/* ===== ERROR ===== */
+.error {
+  color: #d32f2f;
+  margin-top: 10px;
+  font-weight: 500;
+}
+/* ================= POSTER PREVIEW ================= */
+
+.poster-preview {
+  background: linear-gradient(135deg, #ffe4ec, #fff);
+  border-radius: 18px;
+  padding: 24px;
+  max-width: 520px;
+  margin: 20px auto;
+  box-shadow: 0 12px 30px rgba(255, 105, 135, 0.25);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.poster-top h2 {
+  margin: 0;
+  color: #c2185b;
+  font-size: 22px;
+  text-align: center;
+}
+
+.poster-top p {
+  margin-top: 6px;
+  text-align: center;
+  color: #555;
+  font-size: 14px;
+}
+
+.poster-image-placeholder {
+  margin: 20px 0;
+  height: 200px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ffd1dc, #ffeef3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #b71c4c;
+  text-align: center;
+}
+
+.poster-image-placeholder span {
+  font-size: 48px;
+}
+
+.poster-image-placeholder p {
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.poster-details {
+  font-size: 13px;
+  color: #444;
+  line-height: 1.6;
+}
+
+.poster-details strong {
+  color: #880e4f;
+}
+
+.poster-cta {
+  margin-top: 18px;
+  text-align: center;
+}
+
+.poster-cta button {
+  background: linear-gradient(135deg, #ec407a, #d81b60);
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 22px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.poster-cta button:hover {
+  opacity: 0.9;
+}

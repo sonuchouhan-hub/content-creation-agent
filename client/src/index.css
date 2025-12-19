@@ -1,0 +1,107 @@
+/* =========================
+   GLOBAL RESET & BASE
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   ROOT SETTINGS
+========================= */
+:root {
+  font-family: "Poppins", system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+
+  /* We control colors manually */
+  color-scheme: light;
+  color: #4a0f26;
+  background-color: transparent;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: transparent; /* IMPORTANT: allow App.css background */
+}
+
+/* =========================
+   HEADINGS
+========================= */
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-weight: 700;
+  color: #b03060;
+}
+
+/* =========================
+   LINKS
+========================= */
+a {
+  font-weight: 500;
+  color: #b03060;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #d16c91;
+}
+
+/* =========================
+   BUTTON RESET
+   (Actual styles in App.css)
+========================= */
+button {
+  font-family: inherit;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background: none;
+}
+
+/* Remove default focus ring */
+button:focus,
+button:focus-visible {
+  outline: none;
+}
+
+/* =========================
+   INPUT / SELECT RESET
+========================= */
+input,
+select,
+textarea {
+  font-family: inherit;
+  outline: none;
+}
+
+/* =========================
+   PRE (AI OUTPUT)
+========================= */
+pre {
+  font-family: "Poppins", monospace;
+}
+
+/* =========================
+   REMOVE DARK MODE OVERRIDES
+========================= */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #4a0f26;
+    background-color: transparent;
+  }
+}
